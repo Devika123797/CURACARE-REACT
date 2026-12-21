@@ -5,7 +5,8 @@
 CuraCare is a modern, responsive hospital website built using React. It provides a user-friendly platform for patients to explore hospital services, discover medical departments, view doctors, and book appointments.
 
 ## 🌐 Live Demo
-[View CuraCare Website](YOUR_DEPLOYED_NETLIFY_URL)
+https://curacare-react.netlify.app/
+
 
 ## 📌 Project Overview
 
