@@ -1,0 +1,366 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: #f5f9f8;
+    color: #263b42;
+    animation: pageEnter 0.8s ease;
+}
+
+@keyframes pageEnter {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* HEADER */
+
+header {
+    background: white;
+    padding: 17px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 2px 12px #0000000d;
+    position: relative;
+    z-index: 5;
+}
+
+.logo {
+    color: #087e8b;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+nav {
+    display: flex;
+    gap: 21px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #29434b;
+    font-size: 14px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: #087e8b;
+}
+
+nav a::after {
+    content: "";
+    display: block;
+    width: 0;
+    height: 2px;
+    background: #087e8b;
+    transition: width 0.3s;
+}
+
+nav a:hover::after,
+nav a.active::after {
+    width: 100%;
+}
+
+/* HERO WITH HOSPITAL BACKGROUND */
+
+.hero {
+    background:
+        linear-gradient(rgba(8, 54, 66, 0.70), rgba(8, 54, 66, 0.68)),
+        url("https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=1800&auto=format&fit=crop") center/cover no-repeat;
+    padding: 85px 20px;
+    text-align: center;
+    color: white;
+}
+
+.hero .tag {
+    display: inline-block;
+    background: rgba(255,255,255,0.20);
+    color: white;
+    padding: 8px 19px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 17px;
+    border: 1px solid rgba(255,255,255,0.4);
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 44px;
+    margin-bottom: 13px;
+    color: white;
+}
+
+.hero p {
+    color: #f0f8f7;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+/* FORM AREA BACKGROUND */
+
+.form-section {
+    padding: 65px 20px;
+    background:
+        linear-gradient(rgba(229,244,241,0.86), rgba(238,247,246,0.90)),
+        url("https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1800&auto=format&fit=crop") center/cover no-repeat;
+}
+
+/* FORM CONTAINER */
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+}
+
+.form-box {
+    background: rgba(255,255,255,0.96);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 35px rgba(18,59,80,0.13);
+    transition: box-shadow 0.3s;
+    border: 1px solid rgba(255,255,255,0.8);
+}
+
+.form-box:hover {
+    box-shadow: 0 12px 38px #087e8b25;
+}
+
+.form-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 12px;
+}
+
+.form-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: #e3f5f1;
+    color: #087e8b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+}
+
+.form-box h2 {
+    font-family: 'Playfair Display', serif;
+    color: #123b50;
+    font-size: 27px;
+}
+
+.intro {
+    color: #687b80;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 28px;
+}
+
+/* FORM GRID */
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 19px;
+}
+
+.form-group {
+    margin-bottom: 5px;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+label {
+    display: block;
+    color: #34545c;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #cbdedb;
+    border-radius: 7px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    background: white;
+    color: #263b42;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #087e8b;
+    box-shadow: 0 0 0 3px #087e8b1a;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 110px;
+}
+
+/* BUTTON */
+
+.submit-btn {
+    background: #087e8b;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 7px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s, transform 0.3s;
+}
+
+.submit-btn i {
+    margin-right: 8px;
+}
+
+.submit-btn:hover {
+    background: #066b76;
+    transform: translateY(-2px);
+}
+
+.note {
+    font-size: 12px;
+    color: #74878b;
+    margin-top: 15px;
+    line-height: 1.7;
+}
+
+/* STATUS MESSAGE */
+
+#statusMessage {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 7px;
+    color: #075b43;
+    background: #e5f7ef;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+/* EXTRA BACKGROUND BANNER */
+
+.appointment-banner {
+    padding: 65px 20px;
+    text-align: center;
+    color: white;
+    background:
+        linear-gradient(rgba(7,66,77,0.82), rgba(7,66,77,0.82)),
+        url("https://images.unsplash.com/photo-1584982751601-97dcc096659c?w=1800&auto=format&fit=crop") center/cover no-repeat;
+}
+
+.appointment-banner h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.appointment-banner p {
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    background: #123b3d;
+    color: white;
+    padding: 38px 6%;
+    text-align: center;
+    line-height: 1.9;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 7px;
+}
+
+footer p {
+    font-size: 13px;
+    color: #d2e5e2;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 850px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+}
+
+@media(max-width: 600px) {
+    nav {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .hero {
+        padding: 55px 18px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .form-box {
+        padding: 23px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full {
+        grid-column: auto;
+    }
+
+    .submit-btn {
+        width: 100%;
+    }
+
+    .appointment-banner h2 {
+        font-size: 26px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}

@@ -1,0 +1,837 @@
+
+/* =========================================
+   CURACARE HOSPITAL WEBSITE
+   COMPLETE STYLESHEET
+========================================= */
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4faf9;
+    color: #263b45;
+    line-height: 1.6;
+    animation: pageEntrance 0.7s ease both;
+}
+
+@keyframes pageEntrance {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* HEADER */
+
+header {
+    background: #ffffff;
+    min-height: 85px;
+    padding: 15px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.06);
+    position: relative;
+    z-index: 10;
+    animation: headerDrop 0.8s ease both;
+}
+
+@keyframes headerDrop {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+header h2 {
+    color: #087e8b;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 27px;
+}
+
+nav a {
+    color: #263b45;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    display: inline-block;
+    position: relative;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #087e8b;
+    transform: translateY(-2px);
+}
+
+/* MAIN */
+
+main {
+    width: 100%;
+}
+
+main h1 {
+    animation: headingAppear 0.9s ease both;
+}
+
+@keyframes headingAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* HOME PAGE HERO */
+
+.home-page main > section:first-child {
+    background: #e7f5f3;
+    padding: 75px 7%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 50px;
+    min-height: 440px;
+}
+
+.home-page main > section:first-child h1 {
+    font-size: 55px;
+    line-height: 1.15;
+    color: #123e43;
+    margin-bottom: 20px;
+}
+
+.home-page main > section:first-child p {
+    font-size: 19px;
+    color: #52676b;
+    margin-bottom: 28px;
+}
+
+.home-page main > section:first-child img {
+    width: 100%;
+    max-width: 520px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 18px;
+}
+
+.home-page main > section:first-child a {
+    display: inline-block;
+    background: #087f79;
+    color: white;
+    padding: 13px 28px;
+    border-radius: 7px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.home-page main > section:first-child a:hover {
+    background: #065d59;
+}
+
+.home-page main > section:nth-child(2),
+.home-page main > section:nth-child(3) {
+    padding: 65px 7%;
+}
+
+.home-page main > section:nth-child(2) > h2,
+.home-page main > section:nth-child(3) > h2 {
+    text-align: center;
+    color: #123e43;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+/* HOME DEPARTMENT AND DOCTOR CARDS */
+
+.home-page main > section:nth-child(2) > div,
+.home-page main > section:nth-child(3) > div {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.home-page main article {
+    background: #ffffff;
+    padding: 28px;
+    border-radius: 12px;
+    border: 1px solid #e0efec;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.04);
+    transition: 0.3s;
+}
+
+.home-page main article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.09);
+}
+
+/* HOME APPOINTMENT BANNER */
+
+.home-page main > section:nth-child(4) {
+    background: #087f79;
+    margin: 20px 7% 65px;
+    padding: 45px;
+    border-radius: 14px;
+    text-align: center;
+    color: white;
+}
+
+.home-page main > section:nth-child(4) h2 {
+    color: white;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.home-page main > section:nth-child(4) a {
+    display: inline-block;
+    background: white;
+    color: #087f79;
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* OTHER WEBSITE PAGES */
+
+body:not(.home-page) {
+    background: #f4faf9;
+}
+
+body:not(.home-page) main {
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 45px 30px;
+}
+
+body:not(.home-page) main > section {
+    display: block;
+    min-height: auto;
+    padding: 30px;
+    margin-bottom: 25px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+    animation: sectionAppear 0.8s ease both;
+}
+
+body:not(.home-page) main > section:first-child {
+    display: block;
+    min-height: auto;
+    background: #e7f5f3;
+    padding: 40px;
+}
+
+body:not(.home-page) main h1 {
+    color: #123e43;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+body:not(.home-page) main h2 {
+    color: #087f79;
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+body:not(.home-page) main h3 {
+    color: #123e43;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+body:not(.home-page) main p {
+    color: #607477;
+    margin-bottom: 15px;
+}
+
+body:not(.home-page) main a {
+    color: #087f79;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+body:not(.home-page) main a:hover {
+    color: #055d59;
+}
+
+/* DEPARTMENTS PAGE */
+
+.departments-page main article,
+.departments-page main > div article {
+    background: white;
+    padding: 25px;
+    border: 1px solid #dcefeb;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.04);
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.departments-page main article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.departments-page main article h3:first-child {
+    color: #087f79;
+    font-size: 27px;
+}
+
+.department-btn {
+    display: inline-block;
+    background: #087e8b;
+    color: #ffffff !important;
+    padding: 18px 30px;
+    border-radius: 9px;
+    font-size: 18px;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* DOCTORS PAGE */
+
+.doctors-page main article {
+    background: #ffffff;
+    border: 1px solid #dcefeb;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.doctors-page main article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.12);
+}
+
+.doctors-page main article h3 {
+    color: #087f79;
+}
+
+.doctors-page main article a {
+    display: inline-block;
+    background: #087f79;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.doctors-page main article a:hover {
+    background: #055d59;
+    color: white;
+}
+
+.doctor-card img,
+.doctor-photo img {
+    transition: transform 0.5s ease;
+}
+
+.doctor-card:hover img {
+    transform: scale(1.04);
+}
+
+/* FORMS */
+
+.appointments-page main form,
+.contact-page main form,
+.quick-request-page main form,
+.login-page main form,
+.signup-page main form,
+.forgot-page main form {
+    background: white;
+    padding: 35px;
+    border-radius: 14px;
+    border: 1px solid #dcefeb;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    max-width: 750px;
+    margin: 25px auto;
+    display: block;
+    animation: formAppear 0.8s ease both;
+}
+
+@keyframes formAppear {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+main form label {
+    display: block;
+    color: #123e43;
+    font-weight: 600;
+    margin-top: 12px;
+}
+
+body:not(.home-page) main input:not([type="checkbox"]),
+body:not(.home-page) main select,
+body:not(.home-page) main textarea {
+    display: block;
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d3e3df;
+    border-radius: 7px;
+    background: #fbfefe;
+    margin: 8px 0 15px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+body:not(.home-page) main input[type="checkbox"] {
+    width: auto;
+    display: inline-block;
+    margin-right: 8px;
+}
+
+body:not(.home-page) main input:focus,
+body:not(.home-page) main select:focus,
+body:not(.home-page) main textarea:focus {
+    outline: none;
+    border-color: #087f79;
+    box-shadow: 0 0 0 3px rgba(8,127,121,0.1);
+}
+
+/* ALL NORMAL BUTTONS */
+
+body:not(.home-page) main button,
+body:not(.home-page) main input[type="submit"] {
+    display: inline-block;
+    background: #087f79;
+    color: white;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 7px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+body:not(.home-page) main button:hover,
+body:not(.home-page) main input[type="submit"]:hover {
+    background: #055d59;
+    transform: translateY(-3px);
+}
+
+/* SIGNUP PAGE - COMPLETE FIX */
+
+.signup-page main {
+    width: 100%;
+    max-width: 100%;
+    padding: 40px 20px;
+}
+
+.signup-page main > section {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    max-width: 550px;
+    margin: 0 auto 30px;
+    padding: 35px;
+    background: #ffffff;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.signup-page main > section h1 {
+    font-size: 32px;
+    color: #123e43;
+}
+
+.signup-page main form {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    width: 100%;
+    max-width: 100%;
+    margin: 25px auto;
+    padding: 25px;
+    background: white;
+}
+
+.signup-page main form label {
+    display: block;
+    color: #123e43;
+    margin: 12px 0;
+}
+
+.signup-page main form input[type="checkbox"] {
+    display: inline-block;
+    width: auto;
+    margin-right: 8px;
+}
+
+.signup-page main button,
+.signup-page main input[type="submit"],
+.signup-page main input[type="button"] {
+    display: block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    width: 100% !important;
+    min-height: 48px;
+    padding: 14px !important;
+    margin: 20px 0 !important;
+    background: #087e8b !important;
+    color: #ffffff !important;
+    border: none !important;
+    border-radius: 8px !important;
+    font-size: 16px !important;
+    font-weight: bold !important;
+    cursor: pointer;
+}
+
+.signup-page main button:hover,
+.signup-page main input[type="submit"]:hover {
+    background: #066b76 !important;
+}
+
+.signup-page main a {
+    display: inline-block !important;
+    visibility: visible !important;
+    opacity: 1 !important;
+    color: #087e8b !important;
+    text-decoration: underline !important;
+    font-weight: bold;
+}
+
+.signup-page #signupMessage {
+    color: #087e8b;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+/* LOGIN PAGE */
+
+.login-page main form,
+.forgot-page main form {
+    max-width: 480px;
+}
+
+.login-page main button,
+.forgot-page main button {
+    width: 100%;
+}
+
+.login-page .login-button {
+    width: 100%;
+}
+
+/* ABOUT PAGE */
+
+.about-page main section {
+    line-height: 1.8;
+    animation: sectionAppear 0.8s ease both;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.about-page main section:hover {
+    transform: translateY(-5px);
+}
+
+.about-page main section h2 {
+    border-bottom: 2px solid #e2f2ef;
+    padding-bottom: 10px;
+}
+
+.about-page .about-button {
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.about-page .about-button:hover {
+    transform: translateY(-4px);
+    background: #066b75;
+}
+
+/* FAQ PAGE */
+
+.faq-page main details {
+    background: white;
+    border: 1px solid #dcefeb;
+    border-radius: 9px;
+    padding: 18px;
+    margin: 12px 0;
+}
+
+.faq-page main summary {
+    color: #123e43;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.faq-page main details p {
+    margin-top: 15px;
+}
+
+/* PRIVACY AND TERMS */
+
+.privacy-page main section,
+.terms-page main section {
+    padding: 30px;
+    margin-bottom: 18px;
+    background: white;
+    border-bottom: 1px solid #e0eeeb;
+    border-radius: 8px;
+    line-height: 1.8;
+}
+
+/* ANIMATIONS */
+
+@keyframes sectionAppear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes appointmentEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(35px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes loginEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.97);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* APPOINTMENTS ANIMATIONS */
+
+.appointments-page main {
+    animation: appointmentEntrance 0.9s ease both;
+}
+
+.appointments-page input,
+.appointments-page select,
+.appointments-page textarea {
+    transition: 0.3s;
+}
+
+.appointments-page button:hover {
+    transform: translateY(-4px);
+}
+
+/* FOOTER */
+
+footer {
+    background: #123e43;
+    color: white;
+    padding: 30px 7%;
+    text-align: center;
+    width: 100%;
+    animation: footerAppear 1s ease both;
+}
+
+footer h2 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+footer h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #8de0d5;
+}
+
+footer p {
+    color: #d0e4e1;
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+footer a:hover {
+    color: #8de0d5;
+}
+
+footer hr {
+    border: 0;
+    border-top: 1px solid #426368;
+    margin: 15px 0;
+}
+
+@keyframes footerAppear {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* GENERAL HOVER EFFECTS */
+
+button,
+input[type="submit"],
+.btn,
+.button {
+    transition: transform 0.3s ease, background-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+button:hover,
+input[type="submit"]:hover,
+.btn:hover,
+.button:hover {
+    box-shadow: 0 7px 18px rgba(8,126,139,0.22);
+}
+
+main li {
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+main li:hover {
+    transform: translateX(5px);
+    color: #087e8b;
+}
+
+main img {
+    transition: transform 0.4s ease;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .home-page main > section:first-child {
+        grid-template-columns: 1fr;
+    }
+
+    .home-page main > section:first-child h1 {
+        font-size: 42px;
+    }
+
+    .home-page main > section:nth-child(2) > div,
+    .home-page main > section:nth-child(3) > div {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    body:not(.home-page) main {
+        padding: 25px 15px;
+    }
+
+    body:not(.home-page) main > section,
+    body:not(.home-page) main > section:first-child {
+        padding: 22px;
+    }
+
+    body:not(.home-page) main h1 {
+        font-size: 28px;
+    }
+
+    body:not(.home-page) main h2 {
+        font-size: 22px;
+    }
+
+    .appointments-page main form,
+    .contact-page main form,
+    .quick-request-page main form,
+    .login-page main form,
+    .signup-page main form,
+    .forgot-page main form {
+        padding: 22px;
+    }
+}
+
+@media (max-width: 600px) {
+    .home-page main > section:nth-child(2) > div,
+    .home-page main > section:nth-child(3) > div {
+        grid-template-columns: 1fr;
+    }
+
+    .home-page main > section:first-child {
+        padding: 45px 6%;
+    }
+
+    .home-page main > section:first-child h1 {
+        font-size: 36px;
+    }
+
+    .home-page main > section:nth-child(2),
+    .home-page main > section:nth-child(3) {
+        padding: 40px 6%;
+    }
+
+    .home-page main > section:nth-child(4) {
+        margin: 15px 5% 40px;
+        padding: 30px 15px;
+    }
+
+    .signup-page main > section {
+        padding: 20px;
+    }
+
+    .signup-page main form {
+        padding: 15px;
+    }
+
+    footer {
+        padding: 25px 6%;
+    }
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
