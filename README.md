@@ -103,18 +103,6 @@ Visit:
 http://localhost:5173/
 ```
 
-## 📸 Screenshots
-
-Add screenshots of the Home, Departments, Doctors, and Appointment pages here to showcase the website.
-
-## 🔮 Future Enhancements
-
-- Backend integration for appointment management.
-- Secure patient authentication.
-- Database integration for patient and doctor records.
-- Real-time appointment availability.
-- Online consultation functionality.
-- Admin dashboard for hospital management.
 
 ## 👩‍💻 Developer
 
